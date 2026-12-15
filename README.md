@@ -45,31 +45,25 @@ Official marketing site for M3DL — **Next.js 16 + React 19 + TypeScript**, ful
 
 <table>
 <tr>
-<td>
+<td align="center">
 
 **Languages & Core**
-- `C++` (OOP)
-- `JavaScript` / `TypeScript`
-- `SQL` (T-SQL / PostgreSQL)
-- `C#`
+
+`C++` (OOP) · `JavaScript` / `TypeScript` · `SQL` (T-SQL / PostgreSQL) · `C#`
 
 </td>
-<td>
+<td align="center">
 
 **Frameworks & Tools**
-- Node.js · Express · Prisma
-- Next.js · React · WPF (.NET)
-- Socket.IO · Capacitor
-- Git · GitHub Actions
+
+Node.js · Express · Prisma · Next.js · React · WPF (.NET) · Socket.IO · Capacitor · Git · GitHub Actions
 
 </td>
-<td>
+<td align="center">
 
 **Databases & Testing**
-- Microsoft SQL Server
-- PostgreSQL · Supabase
-- Prisma ORM
-- Playwright · k6
+
+Microsoft SQL Server · PostgreSQL · Supabase · Prisma ORM · Playwright · k6
 
 </td>
 </tr>
