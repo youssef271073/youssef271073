@@ -23,6 +23,10 @@ An **Egyptian gym ecosystem** connecting trainees, coaches and gym owners in one
 - Standalone **Command Center** admin app with JWT + TOTP two-factor auth
 - 🛠 `Node.js · Express · Prisma · PostgreSQL · Socket.IO · Next.js · Capacitor · TypeScript`
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/youssef271073/M3DL/main/www/assets/onboarding/role-owner-charts.png" width="430" alt="M3DL — gym owner analytics" />
+</p>
+
 ### 📁 [FileFlow](https://github.com/youssef271073/FileFlow)
 A lightweight, **offline Windows utility** (WPF) where files are dragged from Explorer onto independent floating drop zones for conversion.
 - Image conversion (PNG/JPEG/BMP/TIFF) with JPEG target-size optimization, ZIP creation
@@ -30,11 +34,19 @@ A lightweight, **offline Windows utility** (WPF) where files are dragged from Ex
 - Dark/light themes, native tray, portable mode — **zero NuGet dependencies**
 - 🛠 `C# · WPF · .NET 10 · Win32 P/Invoke · GitHub Actions CI`
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/youssef271073/FileFlow/main/docs/screenshots/fileflow-drop-zones.png" width="560" alt="FileFlow floating drop zones" />
+</p>
+
 ### 🗄️ [F1 2025 Database System](https://github.com/youssef271073/F1-2025-Database-System)
 A complete **Formula 1 2025 relational database** in Microsoft SQL Server, from season calendar to pit-stop strategy.
 - **34 tables · 154 constraints · 35 foreign keys · 25 triggers · 6 views · 29 business queries**
 - Full ERD/EERD documentation and a single verified top-to-bottom build script
 - 🛠 `T-SQL · Microsoft SQL Server · SSMS · ERD`
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/youssef271073/F1-2025-Database-System/main/docs/ERD-full-color.png" width="560" alt="F1 2025 ERD" />
+</p>
 
 ### 🌐 [M3DL-Website](https://github.com/youssef271073/M3DL-Website)
 Official marketing site for M3DL — **Next.js 16 + React 19 + TypeScript**, fully RTL Arabic, SEO-ready, animated with Framer Motion.
@@ -89,3 +101,7 @@ Microsoft SQL Server · PostgreSQL · Supabase · Prisma ORM · Playwright · k6
 ## 📫 Contact
 
 **youssef labeb** — [yousseflabeb2007@gmail.com](mailto:yousseflabeb2007@gmail.com)
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=youssef271073&color=5b4bff" alt="Profile views" />
+</p>
